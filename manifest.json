@@ -1,0 +1,26 @@
+{
+  "short_name": "Wallpapers",
+  "name": "Pixel Perfect Wallpapers",
+  "description": "A free, beautiful, and responsive wallpaper application to find your next perfect background. Browse an endless gallery of high-quality images.",
+  "icons": [
+    {
+      "src": "vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#111827",
+  "background_color": "#111827"
+}
